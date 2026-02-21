@@ -11,7 +11,7 @@ COPY pyproject.toml uv.lock .python-version ./
 # Install dependencies from lock file (ensures reproducible builds)
 RUN uv sync --locked
 # Copy application code
-COPY pipeline.py .
-ENTRYPOINT ["python3","pipeline.py","12"]
+COPY ingest_data.py .
+ENTRYPOINT ["python","ingest_data.py"]
 
 
